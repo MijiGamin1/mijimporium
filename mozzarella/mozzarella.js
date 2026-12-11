@@ -1,5 +1,5 @@
 	setInterval(mozztime, 500);
-	const date = new Date("2026-11:03T12:39:00");
+	const date = new Date("2026-12:11T12:40:00");
 	function mozztime() {
 		let dhms = [];
 		const currdate = new Date();
